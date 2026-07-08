@@ -1,0 +1,1151 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="define2-0-0.xsl"?>
+<!-- ********************************************************************************** -->
+<!-- File: define.xml                                                                   -->
+<!-- Author: u64543503                                                                  -->
+<!-- Description: This is the define.xml for a study                                    -->
+<!-- ********************************************************************************** -->
+<ODM
+  xmlns="http://www.cdisc.org/ns/odm/v1.3"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:def="http://www.cdisc.org/ns/def/v2.0"
+  ODMVersion="1.3.2"
+  FileOID="CDISCPilot-SDTM-defineXML-2.0"
+  FileType="Snapshot"
+  CreationDateTime="2026-07-04T16:29:06"
+  Originator="CDISCPilot-Sim"
+  SourceSystem="SAS Macro definexml"
+  SourceSystemVersion="1.0">
+  <Study OID="CDISCPILOT01">
+  <GlobalVariables>
+    <StudyName>CDISC Pilot 01</StudyName>
+    <StudyDescription>Alzheimer Disease Phase II/III Study of Xanomeline Transdermal Patch</StudyDescription>
+    <ProtocolName>CDISC Pilot 01 Protocol</ProtocolName>
+  </GlobalVariables>
+  <MetaDataVersion OID="CDISC.SDTM.3.2"
+    Name="CDISC Pilot 01, Data Definitions"
+    Description="CDISC Pilot 01, Data Definitions"
+    def:DefineVersion="2.0.0"
+    def:StandardName="SDTM-IG"
+    def:StandardVersion="3.2">
+    <def:AnnotatedCRF>
+      <def:DocumentRef leafID=""/>
+    </def:AnnotatedCRF>
+    <def:SupplementalDoc>
+      <def:DocumentRef leafID="LF.blank"/>
+    </def:SupplementalDoc>
+    <!-- ******************************************* -->
+    <!-- DM             ItemGroupDef INFORMATION *** -->
+    <!-- ******************************************* -->
+    <ItemGroupDef OID="IG.DM"
+      Domain="DM"
+      Name="DM"
+      Repeating="No"
+      IsReferenceData="No"
+      SASDatasetName="DM"
+      Purpose="Tabulation"
+      def:Structure="One record per subject"
+      def:Class="SPECIAL PURPOSE"
+      def:CommentOID=" "
+      def:ArchiveLocationID="LF.dm">
+      <Description>
+      <TranslatedText xml:lang="en">Demographics</TranslatedText>
+      </Description>
+      <ItemRef ItemOID="IT.DM.STUDYID"
+        OrderNumber="1"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.DOMAIN"
+        OrderNumber="2"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.USUBJID"
+        OrderNumber="3"
+        Mandatory="Yes"
+        KeySequence="1"
+      />
+      <ItemRef ItemOID="IT.DM.SUBJID"
+        OrderNumber="4"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.SITEID"
+        OrderNumber="5"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.AGE"
+        OrderNumber="6"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.AGEU"
+        OrderNumber="7"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.SEX"
+        OrderNumber="8"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.RACE"
+        OrderNumber="9"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.ETHNIC"
+        OrderNumber="10"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.ARMCD"
+        OrderNumber="11"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.ARM"
+        OrderNumber="12"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.ACTARMCD"
+        OrderNumber="13"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.ACTARM"
+        OrderNumber="14"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.COUNTRY"
+        OrderNumber="15"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.RFSTDTC"
+        OrderNumber="16"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.RFENDTC"
+        OrderNumber="17"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.DM.DTHDTC"
+        OrderNumber="18"
+        Mandatory="No"
+      />
+      <ItemRef ItemOID="IT.DM.DTHFL"
+        OrderNumber="19"
+        Mandatory="No"
+        MethodOID="MT.DER.DTHFL"
+      />
+      <!-- **************************************************** -->
+      <!-- def:leaf details for hypertext linking the dataset -->
+      <!-- **************************************************** -->
+      <def:leaf ID="LF.dm" xlink:href="dm.xpt">
+        <def:title>dm.xpt </def:title>
+      </def:leaf>
+    </ItemGroupDef>
+    <!-- ******************************************* -->
+    <!-- AE             ItemGroupDef INFORMATION *** -->
+    <!-- ******************************************* -->
+    <ItemGroupDef OID="IG.AE"
+      Domain="AE"
+      Name="AE"
+      Repeating="Yes"
+      IsReferenceData="No"
+      SASDatasetName="AE"
+      Purpose="Tabulation"
+      def:Structure="One record per AE"
+      def:Class="EVENTS"
+      def:CommentOID=" "
+      def:ArchiveLocationID="LF.ae">
+      <Description>
+      <TranslatedText xml:lang="en">Adverse Events</TranslatedText>
+      </Description>
+      <ItemRef ItemOID="IT.AE.STUDYID"
+        OrderNumber="1"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.DOMAIN"
+        OrderNumber="2"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.USUBJID"
+        OrderNumber="3"
+        Mandatory="Yes"
+        KeySequence="1"
+      />
+      <ItemRef ItemOID="IT.AE.AESEQ"
+        OrderNumber="4"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.AETERM"
+        OrderNumber="5"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.AEDECOD"
+        OrderNumber="6"
+        Mandatory="Yes"
+        MethodOID="MT.DER.AEDECOD"
+      />
+      <ItemRef ItemOID="IT.AE.AEBODSYS"
+        OrderNumber="7"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.AESEV"
+        OrderNumber="8"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.AESER"
+        OrderNumber="9"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.AESTDTC"
+        OrderNumber="10"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.AE.AEENDTC"
+        OrderNumber="11"
+        Mandatory="No"
+      />
+      <!-- **************************************************** -->
+      <!-- def:leaf details for hypertext linking the dataset -->
+      <!-- **************************************************** -->
+      <def:leaf ID="LF.ae" xlink:href="ae.xpt">
+        <def:title>ae.xpt </def:title>
+      </def:leaf>
+    </ItemGroupDef>
+    <!-- ******************************************* -->
+    <!-- LBCH           ItemGroupDef INFORMATION *** -->
+    <!-- ******************************************* -->
+    <ItemGroupDef OID="IG.LBCH"
+      Domain="LBCH"
+      Name="LBCH"
+      Repeating="Yes"
+      IsReferenceData="No"
+      SASDatasetName="LBCH"
+      Purpose="Tabulation"
+      def:Structure="One record per lab test"
+      def:Class="FINDINGS"
+      def:CommentOID=" "
+      def:ArchiveLocationID="LF.lbch">
+      <Description>
+      <TranslatedText xml:lang="en">Laboratory Chemistry</TranslatedText>
+      </Description>
+      <ItemRef ItemOID="IT.LBCH.STUDYID"
+        OrderNumber="1"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.DOMAIN"
+        OrderNumber="2"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.USUBJID"
+        OrderNumber="3"
+        Mandatory="Yes"
+        KeySequence="1"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBSEQ"
+        OrderNumber="4"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBTESTCD"
+        OrderNumber="5"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBTEST"
+        OrderNumber="6"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBCAT"
+        OrderNumber="7"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBORRES"
+        OrderNumber="8"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBORRESU"
+        OrderNumber="9"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBSTRESC"
+        OrderNumber="10"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBSTRESN"
+        OrderNumber="11"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBSTRESU"
+        OrderNumber="12"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBNRIND"
+        OrderNumber="13"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBBLFL"
+        OrderNumber="14"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.VISITNUM"
+        OrderNumber="15"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.VISIT"
+        OrderNumber="16"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBDTC"
+        OrderNumber="17"
+        Mandatory="Yes"
+      />
+      <ItemRef ItemOID="IT.LBCH.LBDY"
+        OrderNumber="18"
+        Mandatory="No"
+      />
+      <!-- **************************************************** -->
+      <!-- def:leaf details for hypertext linking the dataset -->
+      <!-- **************************************************** -->
+      <def:leaf ID="LF.lbch" xlink:href="lbch.xpt">
+        <def:title>lbch.xpt </def:title>
+      </def:leaf>
+    </ItemGroupDef>
+    <!-- ************************************************************ -->
+    <!-- The details of each variable is here for all domains -->
+    <!-- ************************************************************ -->
+    <ItemDef OID="IT.DM.STUDYID"
+      Name="STUDYID"
+      DataType="text"
+      Length="12"
+      SASFieldName="STUDYID"
+      def:DisplayFormat="$12."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.DOMAIN"
+      Name="DOMAIN"
+      DataType="text"
+      Length="2"
+      SASFieldName="DOMAIN"
+      def:DisplayFormat="$2."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.USUBJID"
+      Name="USUBJID"
+      DataType="text"
+      Length="30"
+      SASFieldName="USUBJID"
+      def:DisplayFormat="$30."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.SUBJID"
+      Name="SUBJID"
+      DataType="text"
+      Length="4"
+      SASFieldName="SUBJID"
+      def:DisplayFormat="$4."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Subject Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.DM.SITEID"
+      Name="SITEID"
+      DataType="text"
+      Length="3"
+      SASFieldName="SITEID"
+      def:DisplayFormat="$3."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Study Site Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.DM.AGE"
+      Name="AGE"
+      DataType="float"
+      Length="8"
+      SASFieldName="AGE"
+      def:DisplayFormat="8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Age</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.DM.AGEU"
+      Name="AGEU"
+      DataType="text"
+      Length="5"
+      SASFieldName="AGEU"
+      def:DisplayFormat="$5."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Age Units</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.SEX"
+      Name="SEX"
+      DataType="text"
+      Length="1"
+      SASFieldName="SEX"
+      def:DisplayFormat="$1."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Sex</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.SEX"/>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.DM.RACE"
+      Name="RACE"
+      DataType="text"
+      Length="32"
+      SASFieldName="RACE"
+      def:DisplayFormat="$32."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Race</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.RACE"/>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.DM.ETHNIC"
+      Name="ETHNIC"
+      DataType="text"
+      Length="22"
+      SASFieldName="ETHNIC"
+      def:DisplayFormat="$22."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Ethnicity</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.ETHNIC"/>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.DM.ARMCD"
+      Name="ARMCD"
+      DataType="text"
+      Length="8"
+      SASFieldName="ARMCD"
+      def:DisplayFormat="$8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Planned Arm Code</TranslatedText>
+      </Description>
+      <def:Origin Type="Protocol"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.ARM"
+      Name="ARM"
+      DataType="text"
+      Length="20"
+      SASFieldName="ARM"
+      def:DisplayFormat="$20."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Description of Planned Arm</TranslatedText>
+      </Description>
+      <def:Origin Type="Protocol"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.ACTARMCD"
+      Name="ACTARMCD"
+      DataType="text"
+      Length="8"
+      SASFieldName="ACTARMCD"
+      def:DisplayFormat="$8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Actual Arm Code</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.ACTARM"
+      Name="ACTARM"
+      DataType="text"
+      Length="20"
+      SASFieldName="ACTARM"
+      def:DisplayFormat="$20."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Description of Actual Arm</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.COUNTRY"
+      Name="COUNTRY"
+      DataType="text"
+      Length="3"
+      SASFieldName="COUNTRY"
+      def:DisplayFormat="$3."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Country</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.RFSTDTC"
+      Name="RFSTDTC"
+      DataType="text"
+      Length="10"
+      SASFieldName="RFSTDTC"
+      def:DisplayFormat="$10."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Subject Reference Start Date</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.RFENDTC"
+      Name="RFENDTC"
+      DataType="text"
+      Length="10"
+      SASFieldName="RFENDTC"
+      def:DisplayFormat="$10."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Subject Reference End Date</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.DTHDTC"
+      Name="DTHDTC"
+      DataType="text"
+      Length="10"
+      SASFieldName="DTHDTC"
+      def:DisplayFormat="$10."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Date of Death</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.DM.DTHFL"
+      Name="DTHFL"
+      DataType="text"
+      Length="1"
+      SASFieldName="DTHFL"
+      def:DisplayFormat="$1."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Subject Death Flag</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.NY"/>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.AE.STUDYID"
+      Name="STUDYID"
+      DataType="text"
+      Length="12"
+      SASFieldName="STUDYID"
+      def:DisplayFormat="$12."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.AE.DOMAIN"
+      Name="DOMAIN"
+      DataType="text"
+      Length="2"
+      SASFieldName="DOMAIN"
+      def:DisplayFormat="$2."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.AE.USUBJID"
+      Name="USUBJID"
+      DataType="text"
+      Length="11"
+      SASFieldName="USUBJID"
+      def:DisplayFormat="$11."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.AE.AESEQ"
+      Name="AESEQ"
+      DataType="integer"
+      Length="8"
+      SASFieldName="AESEQ"
+      def:DisplayFormat="8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.AE.AETERM"
+      Name="AETERM"
+      DataType="text"
+      Length="200"
+      SASFieldName="AETERM"
+      def:DisplayFormat="$200."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Reported Term</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.AE.AEDECOD"
+      Name="AEDECOD"
+      DataType="text"
+      Length="200"
+      SASFieldName="AEDECOD"
+      def:DisplayFormat="$200."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Dictionary-Derived Term</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.MEDDRA"/>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.AE.AEBODSYS"
+      Name="AEBODSYS"
+      DataType="text"
+      Length="200"
+      SASFieldName="AEBODSYS"
+      def:DisplayFormat="$200."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Body System or Organ Class</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.AE.AESEV"
+      Name="AESEV"
+      DataType="text"
+      Length="20"
+      SASFieldName="AESEV"
+      def:DisplayFormat="$20."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Severity</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.AESEV"/>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.AE.AESER"
+      Name="AESER"
+      DataType="text"
+      Length="2"
+      SASFieldName="AESER"
+      def:DisplayFormat="$2."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Serious Event</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.NY"/>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.AE.AESTDTC"
+      Name="AESTDTC"
+      DataType="text"
+      Length="16"
+      SASFieldName="AESTDTC"
+      def:DisplayFormat="$16."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Start Date/Time</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.AE.AEENDTC"
+      Name="AEENDTC"
+      DataType="text"
+      Length="16"
+      SASFieldName="AEENDTC"
+      def:DisplayFormat="$16."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">End Date/Time</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.STUDYID"
+      Name="STUDYID"
+      DataType="text"
+      Length="12"
+      SASFieldName="STUDYID"
+      def:DisplayFormat="$12."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Study Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.DOMAIN"
+      Name="DOMAIN"
+      DataType="text"
+      Length="2"
+      SASFieldName="DOMAIN"
+      def:DisplayFormat="$2."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Domain Abbreviation</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.USUBJID"
+      Name="USUBJID"
+      DataType="text"
+      Length="11"
+      SASFieldName="USUBJID"
+      def:DisplayFormat="$11."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Unique Subject Identifier</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBSEQ"
+      Name="LBSEQ"
+      DataType="integer"
+      Length="8"
+      SASFieldName="LBSEQ"
+      def:DisplayFormat="8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Sequence Number</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBTESTCD"
+      Name="LBTESTCD"
+      DataType="text"
+      Length="8"
+      SASFieldName="LBTESTCD"
+      def:DisplayFormat="$8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Lab Test Short Name</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBTEST"
+      Name="LBTEST"
+      DataType="text"
+      Length="40"
+      SASFieldName="LBTEST"
+      def:DisplayFormat="$40."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Lab Test Name</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBCAT"
+      Name="LBCAT"
+      DataType="text"
+      Length="10"
+      SASFieldName="LBCAT"
+      def:DisplayFormat="$10."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Category for Lab Test</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBORRES"
+      Name="LBORRES"
+      DataType="text"
+      Length="5"
+      SASFieldName="LBORRES"
+      def:DisplayFormat="$5."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Result in Original Units</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBORRESU"
+      Name="LBORRESU"
+      DataType="text"
+      Length="7"
+      SASFieldName="LBORRESU"
+      def:DisplayFormat="$7."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Original Units</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBSTRESC"
+      Name="LBSTRESC"
+      DataType="text"
+      Length="8"
+      SASFieldName="LBSTRESC"
+      def:DisplayFormat="$8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Result in Std Format</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBSTRESN"
+      Name="LBSTRESN"
+      DataType="float"
+      Length="8"
+      SASFieldName="LBSTRESN"
+      def:DisplayFormat="8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Numeric Result</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBSTRESU"
+      Name="LBSTRESU"
+      DataType="text"
+      Length="7"
+      SASFieldName="LBSTRESU"
+      def:DisplayFormat="$7."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Standard Units</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBNRIND"
+      Name="LBNRIND"
+      DataType="text"
+      Length="8"
+      SASFieldName="LBNRIND"
+      def:DisplayFormat="$8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Reference Range Indicator</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.LBNRIND"/>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBBLFL"
+      Name="LBBLFL"
+      DataType="text"
+      Length="1"
+      SASFieldName="LBBLFL"
+      def:DisplayFormat="$1."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Baseline Flag</TranslatedText>
+      </Description>
+      <CodeListRef CodeListOID="CL.NY"/>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.VISITNUM"
+      Name="VISITNUM"
+      DataType="integer"
+      Length="8"
+      SASFieldName="VISITNUM"
+      def:DisplayFormat="8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Visit Number</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.VISIT"
+      Name="VISIT"
+      DataType="text"
+      Length="20"
+      SASFieldName="VISIT"
+      def:DisplayFormat="$20."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Visit Name</TranslatedText>
+      </Description>
+      <def:Origin Type="Assigned"
+
+      />
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBDTC"
+      Name="LBDTC"
+      DataType="text"
+      Length="16"
+      SASFieldName="LBDTC"
+      def:DisplayFormat="$16."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Date/Time of Collection</TranslatedText>
+      </Description>
+      <def:Origin Type="CRF"
+
+      >
+        <def:DocumentRef leafID="">
+          <def:PDFPageRef PageRefs="  " Type="PhysicalRef"/>
+        </def:DocumentRef>
+      </def:Origin>
+
+    </ItemDef>
+    <ItemDef OID="IT.LBCH.LBDY"
+      Name="LBDY"
+      DataType="float"
+      Length="8"
+      SASFieldName="LBDY"
+      def:DisplayFormat="8."
+    >
+      <Description>
+      <TranslatedText xml:lang="en">Study Day of Collection</TranslatedText>
+      </Description>
+      <def:Origin Type="Derived"
+
+      />
+    </ItemDef>
+    <!-- ************************************************************ -->
+    <!-- Codelists are presented below                                -->
+    <!-- ************************************************************ -->
+    <CodeList OID="CL.AESEV"
+      Name="Severity"
+      DataType="text">
+      <EnumeratedItem CodedValue="MILD" OrderNumber="1">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="MODERATE" OrderNumber="2">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="SEVERE" OrderNumber="3">
+      </EnumeratedItem>
+    </CodeList>
+    <CodeList OID="CL.ETHNIC"
+      Name="Ethnicity"
+      DataType="text">
+      <EnumeratedItem CodedValue="HISPANIC" OrderNumber="1">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="NOTHISP" OrderNumber="2">
+      </EnumeratedItem>
+    </CodeList>
+    <CodeList OID="CL.LBNRIND"
+      Name="Reference Range Indicator"
+      DataType="text">
+      <EnumeratedItem CodedValue="LOW" OrderNumber="1">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="NORMAL" OrderNumber="2">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="HIGH" OrderNumber="3">
+      </EnumeratedItem>
+    </CodeList>
+    <CodeList OID="CL.NY"
+      Name="Yes/No"
+      DataType="text">
+      <EnumeratedItem CodedValue="Y" OrderNumber="1">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="N" OrderNumber="2">
+      </EnumeratedItem>
+    </CodeList>
+    <CodeList OID="CL.RACE"
+      Name="Race"
+      DataType="text">
+      <EnumeratedItem CodedValue="WHITE" OrderNumber="1">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="BLACK" OrderNumber="2">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="ASIAN" OrderNumber="3">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="OTHER" OrderNumber="4">
+      </EnumeratedItem>
+    </CodeList>
+    <CodeList OID="CL.SEX"
+      Name="Sex"
+      DataType="text">
+      <EnumeratedItem CodedValue="M" OrderNumber="1">
+      </EnumeratedItem>
+      <EnumeratedItem CodedValue="F" OrderNumber="2">
+      </EnumeratedItem>
+    </CodeList>
+    <!-- ******************************************* -->
+    <!-- COMPUTATIONAL METHOD INFORMATION *** -->
+    <!-- ******************************************* -->
+    <MethodDef OID="MT.DER.DTHFL"
+               Name="Death Flag Derivation"
+               Type="Computation">
+      <Description>
+      <TranslatedText xml:lang="en">If DTHDTC is not blank then DTHFL=&apos;Y&apos;</TranslatedText>
+      </Description>
+    </MethodDef>
+    <MethodDef OID="MT.DER.AEDECOD"
+               Name="MedDRA AE Term Coding"
+               Type="Computation">
+      <Description>
+      <TranslatedText xml:lang="en">AE terms are coded using MedDRA dictionary</TranslatedText>
+      </Description>
+    </MethodDef>
+    <def:leaf ID="LF.blank" xlink:href=" ">
+      <def:title>Placeholder</def:title>
+    </def:leaf>
+    </MetaDataVersion>
+  </Study>
+</ODM>
